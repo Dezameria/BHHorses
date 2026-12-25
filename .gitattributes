@@ -1,0 +1,16 @@
+# Store text with LF in the repository; check out with the platform's line endings.
+* text=auto
+
+# Shell scripts must keep LF on every platform, or they fail on Linux/macOS/CI ("bad interpreter").
+gradlew text eol=lf
+*.sh    text eol=lf
+
+# Windows batch files need CRLF.
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# Binary files: never convert.
+*.jar   binary
+*.nbt   binary
+*.png   binary
+*.ogg   binary

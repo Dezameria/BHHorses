@@ -1,0 +1,20 @@
+{
+  "slot": "neck",
+  "weight": 1,
+  "effects": [
+    {
+      "type": "bhhorses:stats",
+      "add": {
+        "nerve": 15
+      }
+    }
+  ],
+  "look": {
+    "parts": [
+      {
+        "model": "bhhorses:gear/calming_charm",
+        "texture": "bhhorses:textures/entity/gear/calming_charm.png"
+      }
+    ]
+  }
+}

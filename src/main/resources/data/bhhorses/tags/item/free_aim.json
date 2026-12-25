@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:bow",
+    "minecraft:crossbow",
+    {
+      "id": "#irons_artifice:guns",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "stats": {
+    "speed": [35, 60],
+    "stamina": [40, 65],
+    "power": [65, 95],
+    "agility": [30, 55],
+    "nerve": [60, 90]
+  },
+  "health": [28, 38],
+  "jump": [1.6, 2.4],
+  "ground": {
+    "dirt": 0.4,
+    "sand": -0.4,
+    "mud": 0.1
+  },
+  "scale": 1.08,
+  "look": {
+    "body": "bhhorses:horse/standard",
+    "texture": "bhhorses:textures/entity/horse/black.png",
+    "animations": "bhhorses:horse",
+    "parts": [
+      {
+        "model": "bhhorses:mane/long",
+        "texture": "bhhorses:textures/entity/mane/long_black.png"
+      },
+      {
+        "model": "bhhorses:tail/long",
+        "texture": "bhhorses:textures/entity/tail/long_black.png"
+      },
+      {
+        "model": "bhhorses:feathering/heavy",
+        "texture": "bhhorses:textures/entity/feathering/heavy_black.png"
+      }
+    ]
+  },
+  "spawn": {
+    "weight": 3,
+    "biomes": [
+      "#minecraft:is_forest",
+      "#c:is_plains"
+    ]
+  }
+}

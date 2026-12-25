@@ -1,0 +1,24 @@
+{
+  "slot": "saddle",
+  "weight": 14,
+  "effects": [
+    {
+      "type": "bhhorses:steady_aim",
+      "amount": 0.25
+    },
+    {
+      "type": "bhhorses:stats",
+      "add": {
+        "nerve": 5
+      }
+    }
+  ],
+  "look": {
+    "parts": [
+      {
+        "model": "bhhorses:gear/war_saddle",
+        "texture": "bhhorses:textures/entity/gear/war_saddle.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#minecraft:is_forest",
+    "#c:is_plains",
+    "#c:is_desert",
+    "#minecraft:is_savanna",
+    "#minecraft:is_badlands",
+    "#minecraft:is_mountain",
+    "#minecraft:is_hill",
+    "#c:is_snowy"
+  ]
+}

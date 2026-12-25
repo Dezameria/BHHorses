@@ -1,0 +1,20 @@
+{
+  "slot": "saddle",
+  "weight": 8,
+  "effects": [
+    {
+      "type": "bhhorses:stats",
+      "add": {
+        "stamina": 6
+      }
+    }
+  ],
+  "look": {
+    "parts": [
+      {
+        "model": "bhhorses:gear/trail_saddle",
+        "texture": "bhhorses:textures/entity/gear/trail_saddle.png"
+      }
+    ]
+  }
+}

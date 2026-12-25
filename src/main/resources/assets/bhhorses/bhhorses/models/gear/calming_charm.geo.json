@@ -1,0 +1,84 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.gear.calming_charm",
+				"texture_width": 32,
+				"texture_height": 32,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 4,
+				"visible_bounds_offset": [0, 1, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0.0, 20.0, 0.0]
+				},
+				{
+					"name": "neck",
+					"parent": "body",
+					"pivot": [0.0, 23.0, -9.0],
+					"rotation": [25.0, 0.0, 0.0]
+				},
+				{
+					"name": "throat",
+					"parent": "neck",
+					"pivot": [0.0, 23.0, -9.0],
+					"rotation": [6.0, 0.0, 0.0],
+					"cubes": [
+						{
+							"origin": [-2.95, 24.5, -13.85],
+							"size": [5.9, 1.2, 9.7],
+							"uv": {
+								"north": {
+									"uv": [9, 9],
+									"uv_size": [5, 1]
+								},
+								"east": {
+									"uv": [0, 9],
+									"uv_size": [9, 1]
+								},
+								"south": {
+									"uv": [23, 9],
+									"uv_size": [5, 1]
+								},
+								"west": {
+									"uv": [14, 9],
+									"uv_size": [9, 1]
+								},
+								"up": {
+									"uv": [9, 0],
+									"uv_size": [5, 9]
+								},
+								"down": {
+									"uv": [14, 9],
+									"uv_size": [5, -9]
+								}
+							}
+						}
+					]
+				},
+				{
+					"name": "charm",
+					"parent": "throat",
+					"pivot": [0.0, 24.8, -14.2],
+					"cubes": [
+						{
+							"origin": [-1.0, 21.8, -14.8],
+							"size": [2, 3, 1],
+							"inflate": 0.1,
+							"uv": [0, 10]
+						},
+						{
+							"origin": [-0.5, 22.8, -15.1],
+							"size": [1, 1, 1],
+							"inflate": 0.1,
+							"uv": [28, 0]
+						}
+					]
+				}
+			]
+		}
+	]
+}

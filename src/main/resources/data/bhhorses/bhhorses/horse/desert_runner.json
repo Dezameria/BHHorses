@@ -1,0 +1,41 @@
+{
+  "stats": {
+    "speed": [60, 95],
+    "stamina": [60, 90],
+    "power": [20, 45],
+    "agility": [55, 85],
+    "nerve": [30, 60]
+  },
+  "health": [20, 28],
+  "jump": [2.0, 3.2],
+  "ground": {
+    "sand": 0.8,
+    "stone": -0.1,
+    "snow": -0.6,
+    "mud": -0.4
+  },
+  "scale": 0.94,
+  "look": {
+    "body": "bhhorses:horse/standard",
+    "texture": "bhhorses:textures/entity/horse/dun.png",
+    "animations": "bhhorses:horse",
+    "parts": [
+      {
+        "model": "bhhorses:mane/upright",
+        "texture": "bhhorses:textures/entity/mane/upright_dun.png"
+      },
+      {
+        "model": "bhhorses:tail/short",
+        "texture": "bhhorses:textures/entity/tail/short_dun.png"
+      }
+    ]
+  },
+  "spawn": {
+    "weight": 4,
+    "biomes": [
+      "#c:is_desert",
+      "#minecraft:is_savanna",
+      "#minecraft:is_badlands"
+    ]
+  }
+}

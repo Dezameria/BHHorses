@@ -1,0 +1,20 @@
+{
+  "slot": "blanket",
+  "weight": 2,
+  "effects": [
+    {
+      "type": "bhhorses:stats",
+      "add": {
+        "stamina": 4
+      }
+    }
+  ],
+  "look": {
+    "parts": [
+      {
+        "model": "bhhorses:gear/wool_blanket",
+        "texture": "bhhorses:textures/entity/gear/wool_blanket.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "values": [
+    "#minecraft:base_stone_overworld",
+    "#minecraft:base_stone_nether",
+    "#minecraft:stone_bricks",
+    "#minecraft:terracotta",
+    "#c:stones",
+    "#c:cobblestones",
+    "#c:sandstone/blocks",
+    "#c:gravels",
+    "minecraft:bricks",
+    "minecraft:smooth_stone"
+  ]
+}

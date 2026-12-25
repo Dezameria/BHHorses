@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "WWW",
+    "WWW"
+  ],
+  "key": {
+    "W": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "result": {
+    "id": "bhhorses:gear",
+    "count": 1,
+    "components": {
+      "bhhorses:gear": "bhhorses:wool_blanket"
+    }
+  }
+}

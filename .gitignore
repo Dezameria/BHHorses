@@ -1,0 +1,26 @@
+# Gradle / build
+.gradle/
+build/
+.kotlin/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Run directories
+run-client/
+run-server/
+run-gametest/
+runs/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Other mods to try in the dev runs
+dev-mods/
+
+__pycache__/

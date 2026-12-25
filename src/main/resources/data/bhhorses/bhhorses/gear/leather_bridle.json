@@ -1,0 +1,20 @@
+{
+  "slot": "head",
+  "weight": 1,
+  "effects": [
+    {
+      "type": "bhhorses:stats",
+      "add": {
+        "agility": 10
+      }
+    }
+  ],
+  "look": {
+    "parts": [
+      {
+        "model": "bhhorses:gear/leather_bridle",
+        "texture": "bhhorses:textures/entity/gear/leather_bridle.png"
+      }
+    ]
+  }
+}

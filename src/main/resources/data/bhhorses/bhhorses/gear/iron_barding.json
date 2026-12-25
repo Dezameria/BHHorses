@@ -1,0 +1,25 @@
+{
+  "slot": "armor",
+  "weight": 30,
+  "effects": [
+    {
+      "type": "bhhorses:armor",
+      "points": 9
+    },
+    {
+      "type": "bhhorses:stats",
+      "add": {
+        "agility": -8,
+        "nerve": 5
+      }
+    }
+  ],
+  "look": {
+    "parts": [
+      {
+        "model": "bhhorses:gear/iron_barding",
+        "texture": "bhhorses:textures/entity/gear/iron_barding.png"
+      }
+    ]
+  }
+}

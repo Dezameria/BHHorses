@@ -1,0 +1,72 @@
+{
+  "energy": {
+    "gallop_seconds": [30, 90],
+    "canter_cost": 0.3,
+    "trot_cost": 0.04,
+    "walk_seconds": 200,
+    "stand_seconds": 80,
+    "rest_seconds": 35,
+    "jump": 0.04,
+    "recover_at": 0.25
+  },
+  "fatigue": {
+    "per_bar": 0.08,
+    "rest_seconds": 300,
+    "ceiling_loss": 0.6
+  },
+  "hunger": {
+    "seconds": 2400,
+    "work_factor": 2.0,
+    "hungry_below": 0.3,
+    "hungry_regen": 0.4
+  },
+  "bond": {
+    "tame_at": 0.15,
+    "per_km": 0.04,
+    "per_meal": 0.05,
+    "push_on_at": 0.6
+  },
+  "footing": {
+    "surfaces": {
+      "dirt": {
+        "speed": 1.0,
+        "cost": 1.0,
+        "wet_speed": 0.9,
+        "wet_cost": 1.25
+      },
+      "sand": {
+        "speed": 0.86,
+        "cost": 1.35,
+        "wet_speed": 0.95,
+        "wet_cost": 1.1
+      },
+      "stone": {
+        "speed": 0.96,
+        "cost": 1.1,
+        "wet_speed": 0.86,
+        "wet_cost": 1.2
+      },
+      "snow": {
+        "speed": 0.84,
+        "cost": 1.4,
+        "wet_speed": 0.8,
+        "wet_cost": 1.5
+      },
+      "mud": {
+        "speed": 0.78,
+        "cost": 1.6,
+        "wet_speed": 0.74,
+        "wet_cost": 1.75
+      }
+    },
+    "affinity_speed": 0.12,
+    "affinity_cost": 0.35,
+    "learn_per_km": 0.05,
+    "learn_cap": 0.3
+  },
+  "load": {
+    "carry": [15, 60],
+    "slowdown": 0.4,
+    "climb_cost": 1.5
+  }
+}

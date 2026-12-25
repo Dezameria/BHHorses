@@ -1,0 +1,56 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.tail.long",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 4,
+				"visible_bounds_offset": [0, 1, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0.0, 20.0, 0.0]
+				},
+				{
+					"name": "tail",
+					"parent": "body",
+					"pivot": [0.0, 23.4, 11.8],
+					"cubes": [
+						{
+							"origin": [-1.0, 20.0, 11.2],
+							"size": [2, 4, 3],
+							"inflate": 0.25,
+							"uv": [0, 26]
+						},
+						{
+							"origin": [-1.5, 7.8, 11.0],
+							"size": [3, 13, 4],
+							"inflate": 0.1,
+							"uv": [16, 0]
+						},
+						{
+							"origin": [-1.5, 2.0, 11.0],
+							"size": [3, 6, 4],
+							"inflate": 0.1,
+							"uv": [42, 0]
+						},
+						{
+							"origin": [0.0, 2.4, 9.0],
+							"size": [0.0, 18.0, 8.0],
+							"uv": [0, 0]
+						},
+						{
+							"origin": [-3.0, 3.4, 13.0],
+							"size": [6.0, 16.0, 0.0],
+							"uv": [30, 0]
+						}
+					]
+				}
+			]
+		}
+	]
+}

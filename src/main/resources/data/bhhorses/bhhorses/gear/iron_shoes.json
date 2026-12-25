@@ -1,0 +1,22 @@
+{
+  "slot": "shoes",
+  "weight": 4,
+  "effects": [
+    {
+      "type": "bhhorses:footing",
+      "add": {
+        "stone": 0.4,
+        "dirt": 0.15,
+        "sand": -0.15
+      }
+    }
+  ],
+  "look": {
+    "parts": [
+      {
+        "model": "bhhorses:gear/iron_shoes",
+        "texture": "bhhorses:textures/entity/gear/iron_shoes.png"
+      }
+    ]
+  }
+}

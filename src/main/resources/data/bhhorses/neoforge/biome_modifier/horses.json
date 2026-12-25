@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#bhhorses:has_horses",
+  "spawners": {
+    "type": "bhhorses:horse",
+    "weight": 3,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}
